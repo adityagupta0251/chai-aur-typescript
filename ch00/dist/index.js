@@ -1,5 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
+require("./typesinTs");
 function greet(person) {
     return `Hello ${person}, Welcome to Chaicode`;
 }

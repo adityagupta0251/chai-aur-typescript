@@ -7,3 +7,4 @@ function greet(person: string ): string {
 
 const username: string = "Chai aur Typescript"
 console.log(greet(username))
+
